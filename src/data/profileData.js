@@ -5,7 +5,7 @@ export const profileInfo = {
   firstName: 'ชโลธร',
   lastName: 'ชูทอง',
   fullNameEn: 'Asst. Prof. Dr. Chalothon Chootong',
-  position: 'อาจารย์ประจำ และประธานหลักสูตรวิทยาการคอมพิวเตอร์',
+  position: 'อาจารย์ประจำ ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ',
   department: 'ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ',
   faculty: 'คณะวิทยาศาสตร์ ศรีราชา มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา',
   facultyEn: 'Faculty of Science at Sriracha, Kasetsart University Sriracha Campus',
@@ -52,13 +52,6 @@ export const experienceData = [
     period: '2552 - ปัจจุบัน',
     role: 'อาจารย์ประจำ',
     place: 'ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ คณะวิทยาศาสตร์ ศรีราชา มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา',
-    current: true,
-  },
-  {
-    id: 'exp-2',
-    period: 'ปัจจุบัน',
-    role: 'ประธานหลักสูตรวิทยาการคอมพิวเตอร์',
-    place: 'ภาควิชาวิทยาการคอมพิวเตอร์และสารสนเทศ คณะวิทยาศาสตร์ ศรีราชา',
     current: true,
   },
   {
